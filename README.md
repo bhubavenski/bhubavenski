@@ -8,8 +8,8 @@ My journey into programming began 5 years ago when I enrolled in a specialized I
 
 * 🌍  I'm based in Sofia, Bulgaria
 * ✉️  You can contact me at [borishubavenski7@gmail.com](mailto:borishubavenski7@gmail.com)
-* 🚀  I'm currently working on [Build your own Git](https://app.codecrafters.io/courses/git/overview) with C++
-* 🧠  I'm learning C++ & STL
+* 🚀  I'm currently working on auto shop ERP system
+* 🧠  I'm learning cloud tech
 * 🤝  I'm open to collaborating on projects related to social impact apps, cryptocurrency applications, or FiveM scripts.
 
 ### Skills
