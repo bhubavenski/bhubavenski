@@ -1,7 +1,7 @@
 Hi 👋 My name is Boris
 =================================
 
-Fullstack React Developer
+Fullstack Developer
 -------------------------
 
 My journey into programming began 5 years ago when I enrolled in a specialized IT school, majoring in application programming with C#. Thanks to my teacher's enthusiasm, I became deeply passionate about programming and grew more interested by the day. A year later, I started playing one of my favorite games—GTA V Roleplay—where I ran my own server. This led me to learn Lua to create custom scripts and enhance the player experience. For me, the users have always been the most important aspect of any project. I later wanted to apply UI to these scripts to make them more user-friendly and visually appealing, which required technologies like HTML, JS, and CSS. That's how I discovered the world of web development. Today, I am a fullstack developer specializing in React.
